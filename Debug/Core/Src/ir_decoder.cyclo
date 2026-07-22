@@ -1,0 +1,5 @@
+../Core/Src/ir_decoder.c:21:6:IR_Init	1
+../Core/Src/ir_decoder.c:25:6:HAL_TIM_IC_CaptureCallback	38
+../Core/Src/ir_decoder.c:141:10:IR_GetIRData	1
+../Core/Src/ir_decoder.c:145:9:IR_GetCommand	1
+../Core/Src/ir_decoder.c:149:6:IR_Reset	1
